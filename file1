@@ -1,0 +1,28 @@
+// Sample Java file: RectangleArea.java
+
+import java.util.Scanner;
+
+public class RectangleArea {
+
+    // Method to calculate area
+    public static double calculateArea(double length, double width) {
+        return length * width;
+    }
+
+    public static void main(String[] args) {
+        Scanner scanner = new Scanner(System.in);
+
+        // Prompt user for input
+        System.out.print("Enter the length of the rectangle: ");
+        double length = scanner.nextDouble();
+
+        System.out.print("Enter the width of the rectangle: ");
+        double width = scanner.nextDouble();
+
+        // Calculate and display the area
+        double area = calculateArea(length, width);
+        System.out.println("The area of the rectangle is: " + area);
+
+        scanner.close();
+    }
+}:
